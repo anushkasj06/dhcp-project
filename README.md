@@ -21,8 +21,7 @@ Follow the steps below to get started with the DHCP-Project:
 
 ```bash
 # Clone the repository
-git clone https://github.com/MauricioCa07/DHCP-Project.git
-```
+gh repo clone anushkasj06/dhcp-project```
 
 ### Step 2: Setting Up the Client
 
